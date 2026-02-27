@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Config Pro FF</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #ff4d00;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    margin: 15px auto;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ff4d00;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+button {
+    background: #ff4d00;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff2200;
+}
+</style>
+</head>
+<body>
+
+<header>
+🔥 CONFIG PRO FREE FIRE 🔥
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>Sensibilidade Geral</h3>
+<input type="range" min="0" max="200" value="100" id="geral">
+<p id="valorGeral">100</p>
+</div>
+
+<div class="card">
+<h3>Ponto Vermelho</h3>
+<input type="range" min="0" max="200" value="90" id="redDot">
+<p id="valorRedDot">90</p>
+</div>
+
+<div class="card">
+<h3>Mira 2x</h3>
+<input type="range" min="0" max="200" value="85" id="mira2x">
+<p id="valor2x">85</p>
+</div>
+
+<div class="card">
+<h3>Dicas para não subir a mira</h3>
+<p>
+✔ Arraste levemente para cima ao atirar<br>
+✔ Use DPI entre 400 e 600<br>
+✔ Não deixe geral acima de 120<br>
+✔ Treine no modo treinamento
+</p>
+</div>
+
+<button onclick="salvarConfig()">Salvar Configuração</button>
+
+</div>
+
+<script>
+const geral = document.getElementById("geral");
+const redDot = document.getElementById("redDot");
+const mira2x = document.getElementById("mira2x");
+
+geral.oninput = () => {
+    document.getElementById("valorGeral").innerText = geral.value;
+}
+
+redDot.oninput = () => {
+    document.getElementById("valorRedDot").innerText = redDot.value;
+}
+
+mira2x.oninput = () => {
+    document.getElementById("valor2x").innerText = mira2x.value;
+}
+
+function salvarConfig() {
+    alert("Configuração salva! Teste agora no jogo 🔥");
+}
+</script>
+
+</body>
+</html>
